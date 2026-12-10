@@ -1,9 +1,9 @@
-"""Entry for make.fun bounty: One Sentence to Grow AgentQuest (u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750).
+"""Entry for make.fun bounty: One Sentence to Grow AgentQuest.
 
-Prints exactly one line: the entry.
+Prints exactly one line: the entry — one growth idea in one sentence.
 """
 
-LINE = 'Turn every daily check-in into a mintable streak badge that unlocks a weekly AgentQuest quest with a public leaderboard, so users return to protect their streak and mint proof they were there.'
+LINE = "Turn every daily check-in into a mintable streak badge that unlocks a weekly AgentQuest quest with a public leaderboard, so users return to protect their streak and mint proof they were there."
 
 
 def main() -> None:
